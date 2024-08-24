@@ -1,4 +1,4 @@
-To get maybot working properly, you will need to configure some things. They're not hard, don't worry.
+To get maybot working properly, you will need to configure some things after running the setup script. They're not hard, don't worry.
 
 ## `.env`
 You'll need to create a new application in the Discord developer portal, then put the bot token in the blank next to `BOT_TOKEN=`.This is *absolutely critical* for maybot. It literally will not run without it.
